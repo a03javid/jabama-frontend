@@ -1,0 +1,30 @@
+div.header{
+    /* background-color: blueviolet; */
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-bottom: 80px;
+}
+section.residences‌Box{
+    width: 100%;
+    height: 100%;
+    padding: 5px 10px 5px;
+    /* background-color: brown; */
+}   
+section.residencesList{    
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    row-gap: 45px;
+    column-gap: 20px;   
+}
+.categoryInfo{
+    padding-bottom: 17px;
+}
+.categoryName{
+    font-size: 16px;
+    padding-bottom: 3px;
+}
+.count{
+    font-size: 10px;
+    color: rgb(101, 100, 100);
+}

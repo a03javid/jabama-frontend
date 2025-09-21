@@ -1,0 +1,22 @@
+button.city-item{
+    height: 220px;
+    width: 160px;
+    border: none;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: flex-start;
+    cursor: pointer;
+    
+}
+
+.city-image{
+    height: 200px;
+    width: 160px;
+    border-radius: 10px;
+}
+.city-name{
+    font-size: 14px;
+    font-weight: 500;
+}

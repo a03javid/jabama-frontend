@@ -1,0 +1,182 @@
+.new-header-container {
+  display: flex;
+  justify-content: space-between;
+  height: 200px;
+  /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+  z-index: 10000;
+  padding-bottom: 20px;
+
+  /* خیلی مهم */
+  position: absolute;
+  top: 10px;
+  right: 240px;
+  /* خیلی مهم */
+  left: 222px;
+}
+.new-jabama-logo {
+  height: 20px;
+  cursor: pointer;
+  margin-top: 25px;
+}
+
+.new-search-bar {
+  height: 60px;
+  /* width: 550px; */
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  /* justify-content: space-between; */
+  gap: 50px;
+  align-items: center;
+  /* gap: 30px; */
+  border-radius: 35px 35px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  align-self: self-end;
+  background-color: #ffffff;
+  /* background-color: palevioletred; */
+}
+.new-filter {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  gap: 25px;
+  /* background-color: blueviolet; */
+}
+
+.new-divider {
+  background-color: rgba(193, 193, 193, 0.283);
+  width: 0.1px;
+  height: 24px;
+  align-self: center;
+}
+.new-loc-filter {
+  font-size: 9px;
+
+  color: rgb(0, 0, 0);
+  border: none;
+  padding: 0px 20px;
+  border-radius: 0px 35px 35px 0px;
+  cursor: pointer;
+  font-weight: 200;
+  align-self: center;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+
+.new-loc-filter > span {
+  color: rgb(199, 196, 196);
+  font-size: 9px;
+}
+
+.new-in-filter {
+  font-size: 9px;
+
+  color: rgb(0, 0, 0);
+  border: none;
+  cursor: pointer;
+  font-weight: 200;
+  display: flex;
+  align-self: center;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background-color: rgb(255, 255, 255);
+}
+
+.new-in-filter > span {
+  color: rgb(199, 196, 196);
+  font-size: 9px;
+}
+
+.new-out-filter {
+  font-size: 9px;
+  color: rgb(0, 0, 0);
+  border: none;
+  cursor: pointer;
+  font-weight: 200;
+  align-self: center;
+  white-space: nowrap;
+  display: flex;
+  gap: 5px;
+  flex-direction: column;
+  background-color: rgb(255, 255, 255);
+}
+
+.new-out-filter > span {
+  color: rgb(199, 196, 196);
+  font-size: 9px;
+}
+
+.new-count-filter {
+  font-size: 9px;
+
+  color: rgb(93, 93, 93);
+  border: none;
+  cursor: pointer;
+  font-weight: 200;
+  align-self: center;
+  white-space: nowrap;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+}
+
+.new-count-filter > span {
+  color: rgb(199, 196, 196);
+  font-size: 9px;
+}
+
+.new-profile {
+  display: flex;
+  padding-left: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  width: fit-content;
+  background-color: #fafafa;
+  margin-top: 10px;
+}
+.new-btn-profile {
+  border: none;
+  border-radius: 5px;
+  width: fit-content;
+  font-size: 10px;
+  font-weight: 400;
+  cursor: pointer;
+  background-color: #ffffff;
+  margin-top: 30px;
+  height: 32px;
+}
+.new-btn-profile new-btn-profile {
+  width: fit-content;
+}
+.new-login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  /* padding-left: 5px; */
+  background-color: #ffffff;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 85px;
+  height: 30px;
+  margin-top: 25px;
+}
+.new-human-logo {
+  width: 17px;
+  height: 17px;
+}
+.new-btn-login {
+  background-color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 400;
+}

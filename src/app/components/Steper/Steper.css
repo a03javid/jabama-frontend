@@ -1,0 +1,137 @@
+.steper-container{
+    /* background-color: palevioletred; */
+    width: 100%;
+    height: 60px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+.registration{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    /* background-color: aquamarine; */
+}
+.circle-by-text-registration{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    /* background-color: peachpuff; */
+}
+.circle-by-text-registration span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.circle-registration{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 25px;
+    border: solid 2px black;
+    background-color: black;
+    margin-top: 20px;
+}
+.circle-registration-new{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 25px;
+    border: solid 2px gray;
+    margin-top: 20px;
+}
+.horizontal-line-registration{
+    width: 180px;
+    height: 10px;
+    border-radius: 25px;
+    background-color: black;
+    margin-right: -20px;
+    margin-top: -10px;
+}
+.horizontal-line-registration-new{
+    width: 180px;
+    height: 10px;
+    border-radius: 25px;
+    background-color: gray;
+    margin-right: -20px;
+    margin-top: -10px;
+}
+.confirmation{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.circle-by-text-confirmation{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* background-color: blanchedalmond; */
+    margin-right: -60px;
+    gap: 10px;
+
+}
+.circle-by-text-confirmation span{
+    font-size: 12px;
+    font-weight: 400;
+}
+.circle-confirmation{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 25px;
+    border: solid 2px gray;
+    margin-top: 20px;
+}
+.circle-confirmation-new{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 25px;
+    border: solid 2px black;
+    background-color: black;
+    margin-top: 20px;
+}
+.horizontal-line-confirmation{
+    width: 180px;
+    height: 10px;
+    border-radius: 25px;
+    margin-right: -15px;
+    background-color: gray;
+    margin-top: -10px;
+}
+.horizontal-line-confirmation-new{
+    width: 180px;
+    height: 10px;
+    border-radius: 25px;
+    margin-right: -15px;
+    background-color: black;
+    margin-top: -10px;
+}
+.payment{
+    /* background-color: darkgreen; */
+    margin-right: -30px;
+}
+.circle-by-text-payment{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 400;
+    gap: 10px;
+}
+.circle-payment{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 25px;
+    border: solid 2px gray;
+    margin-top: 20px;
+    margin-right: -25px;
+}

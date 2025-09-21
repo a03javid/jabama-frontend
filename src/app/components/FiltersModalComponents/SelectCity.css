@@ -1,0 +1,75 @@
+.select-city-box{
+    width: 100%;
+    /* background-color: wheat; */
+    width: 392px;
+}
+.select-city-box-header{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin-right: 20px;
+    gap: 10px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+.select-city-box-header img{
+    width: 20px;
+    height: 20px;
+}
+.select-city-box-header p{
+    font-size: 12px;
+    font-weight: 600;
+}
+.select-city-container{
+    margin-right: 50px;
+    font-size: 12px;
+    font-weight: 300;
+    /* background-color: green; */
+    width: 300px;
+}
+.city-item{
+    background-color: rgb(255, 255, 255);
+    width: 100px;
+}
+
+.custom-checkbox{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-bottom: 7px;
+}
+.custom-checkbox input {
+  display: none;
+}
+.custom-checkbox .checkmark {
+  width: 18px;
+  height: 18px;
+  border: 0.05px solid gray;
+  border-radius: 4px;
+  position: relative;
+  cursor: pointer;
+}
+.custom-checkbox input:checked + .checkmark {
+  background-color: #000000;
+  border: none;
+}
+.custom-checkbox input:checked + .checkmark::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 1px;
+  width: 4px;
+  height: 9px;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.select-city-container ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}

@@ -1,0 +1,115 @@
+.backgroundImage {
+  width: 1906px;
+  margin-right: -240px;
+}
+.headerHome {
+  background-color: aqua;
+}
+.categoryContainer {
+  position: relative;
+  top: -120px;
+  background-color: rgb(255, 255, 255);
+  height: 90px;
+  display: flex;
+  gap: 8px;
+  justify-content: row;
+  border-radius: 10px;
+  align-items: center;
+  padding-right: 7px;
+  padding-bottom: 7px;
+  padding-top: 7px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.categoryItemFake {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: solid 1px black;
+  border-radius: 10px;
+  width: 70px;
+  height: 70px;
+  border: none;
+  background-color: white;
+  cursor: pointer;
+  margin-left: 7px;
+  border: 0.05px solid black;
+}
+.categoryImageFake {
+  width: 25px;
+  height: 25px;
+}
+.categoryNameFake {
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.loading {
+}
+
+.mainLists {
+  padding-right: 10px;
+  padding-left: 10px;
+  margin-top: -80px;
+}
+
+.popularCitiesContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.tehranContainer {
+  margin-top: 140px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.popularCitiesContainer > div > h1,
+.tehranContainer > div > h1 {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.popularCitiesContainer > div > h2,
+.tehranContainer > div > h2 {
+  font-size: 12px;
+  font-weight: 200;
+}
+
+/*  Scrollable Lists  */
+section.cityList,
+section.residencesList {
+  display: flex;
+  flex-direction: row;
+  gap: 9px;
+  max-width: 100vw;
+  /* background-color: aquamarine; */
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+  flex-wrap: nowrap;
+}
+
+/*  Hello Section  */
+.hello {
+  z-index: 10000;
+  position: relative;
+  color: white;
+  top: -350px;
+  right: 120px;
+}
+.hello > p {
+  font-size: 10px;
+  font-weight: 400;
+}
+.hello > span {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.searchBar {
+  position: relative;
+}

@@ -1,0 +1,82 @@
+.filtersModalConainer{
+    /* background-color: blueviolet; */
+    width: 400px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.filtersModalHorizontalLine{
+    height: 0.06px;
+    width: 400px;
+    background-color: gray;
+}
+.filtersModalTopConainer{
+    /* background-color: blue; */
+    width: 100%;
+    height: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.filtersModalTilte{
+    color: black;
+    font-size: 12px;
+    font-weight: 600;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    margin-top: -10px;
+}
+.filtersModalMiddleConainer {
+    /* background-color: palegoldenrod; */
+    width: 100%;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    /* overflow-y: auto; */
+    overflow-y: scroll;
+    scrollbar-width: thin;
+}
+
+
+
+
+
+.filtersModalBottomConainer{
+    /* background-color: chocolate; */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    margin-bottom: -10px;
+    gap: 10px;
+    
+
+}
+.removeApplyFilterBtn{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.removeApplyFilterBtn button{
+    width: 100px;
+    height: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.removeFilterBtn{
+    color: black;
+    background-color: rgb(255, 255, 255);
+}
+.applyFilterBtn{
+    color: white;
+    background-color: black;
+}

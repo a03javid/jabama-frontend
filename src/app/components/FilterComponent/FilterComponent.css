@@ -1,0 +1,307 @@
+
+.filter-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    height: 40px;
+    margin-top: 10px;
+
+}
+.city-selection-button-container{
+    border: solid gray 0.07px;
+    border-radius: 50px;
+    width: fit-content;
+    display: flex;
+    flex-direction: row;
+    padding-left: 7px;
+    padding-right: 7px;
+}
+/* این استایل به همه پاپ اور ها داده شده دستکاری نکنم */
+.popover-wrapper {
+    border-radius: 50px;
+    width: fit-content;
+    padding-left: 7px;
+    padding-right: 7px;
+}
+/* استایل های مروبط به دکمه انتخاب شهر  */
+.selection-city-button-item{
+    background-color: white;
+    display: flex;
+    gap: 7px;
+    flex-direction: row;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border: solid 0.07px gray;
+    border-radius: 25px;
+}
+.selection-city-button-item-clicked{
+    background-color: rgb(247, 242, 242);
+    display: flex;
+    gap: 7px;
+    flex-direction: row;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border: solid 2px rgb(0, 0, 0);
+    border-radius: 25px;
+}
+.open-city-popover-btn{
+    background-color: white;
+    border: none;
+    cursor:context-menu;
+}
+.delete-city-btn{
+    background-color: white;
+    border: none;
+    cursor: pointer;
+}
+.open-city-popover-btn-clicked{
+    background-color: rgb(247, 242, 242);
+    border: none;
+    cursor:context-menu;
+}
+.delete-city-btn-clicked{
+    background-color: rgb(247, 242, 242);
+    border: none;
+    cursor: pointer;
+}
+/* پایان استایل های مربوط به انتخاب شهر */
+
+/* استایل های مربوط به انتخاب تاریخ رزرو */
+.selection-date-button-item{
+    background-color: white;
+    display: flex;
+    gap: 7px;
+    flex-direction: row;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border: solid 0.07px gray;
+    border-radius: 25px;
+}
+.selection-date-button-item-clicked{
+    background-color: rgb(247, 242, 242);
+    display: flex;
+    gap: 7px;
+    flex-direction: row;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border: solid 2px rgb(0, 0, 0);
+    border-radius: 25px;
+}
+.open-date-popover-btn{
+    background-color: white;
+    border: none;
+    cursor:context-menu;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 7px;
+
+}
+.open-date-popover-btn img{
+    width: 10px;
+    height: 10px;
+}
+.open-date-popover-btn-clicked{
+    background-color: rgb(247, 242, 242);
+    border: none;
+    cursor:context-menu;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 7px;
+}
+.open-date-popover-btn-clicked img{
+    width: 10px;
+    height: 10px;
+}
+.delete-date-btn{
+    background-color: rgb(247, 242, 242);
+    border: none;
+    cursor: pointer;
+}
+.delete-date-btn-clicked{
+    background-color: rgb(247, 242, 242);
+    border: none;
+    cursor: pointer;
+}
+/* پایان استایل های مربوط به انتخاب تاریخ رزرو */
+
+/* استایل های مربوط به انتخاب تعداد نفرات */
+.selection-counter-button-item{
+    background-color: white;
+    display: flex;
+    gap: 7px;
+    flex-direction: row;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border: solid 0.07px gray;
+    border-radius: 25px;  
+}
+.selection-counter-button-item-clicked{
+    background-color: rgb(247, 242, 242);
+    display: flex;
+    gap: 7px;
+    flex-direction: row;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    border: solid 2px rgb(0, 0, 0);
+    border-radius: 25px;
+}
+.open-counter-popover-btn{
+    background-color: white;
+    border: none;
+    cursor:context-menu;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 7px;
+}
+.open-counter-popover-btn img{
+    width: 10px;
+    height: 10px;
+}
+.open-counter-popover-btn-clicked{
+    background-color: rgb(247, 242, 242);
+    border: none;
+    cursor:context-menu;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 7px;
+}
+.open-counter-popover-btn-clicked img{
+    width: 10px;
+    height: 10px;
+}
+.delete-counter-btn{
+    background-color: rgb(247, 242, 242);
+    border: none;
+    cursor: pointer;
+}
+.delete-counter-btn-clicked{
+    background-color: rgb(247, 242, 242);
+    border: none;
+    cursor: pointer;
+}
+/* پایان استایل های مربوط به انتخاب تعداد نفرات */
+
+/* استایل مربوط به دکمه مودال فیلتر ها */
+.selection-modal-button-item {
+    background-color: white;
+    border:solid gray 0.07px;
+    padding-left: 7px;
+    padding-right: 7px;
+    width: fit-content;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+}
+.selection-modal-button-item-clicked {
+    background-color: rgb(247, 242, 242);
+    border:solid black 2px;
+    padding-left: 7px;
+    padding-right: 7px;
+    width: fit-content;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+}
+/* پایان دکمه مربوط به مودال فیلتر ها */
+
+/* .btn-city-choice {
+    background-color: rgb(255, 255, 255);
+    width: fit-content;
+    border: none;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+} */
+
+.selection-residence-type-button-item{
+    background-color: white;
+    border:solid gray 0.07px;
+    padding-left: 7px;
+    padding-right: 7px;
+    width: fit-content;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+}
+.selection-residence-type-button-item-clicked{
+    background-color: rgb(247, 242, 242);
+    border:solid black 2px;
+    padding-left: 7px;
+    padding-right: 7px;
+    width: fit-content;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    cursor: pointer;
+}
+/* .btn-residence-type {
+    background-color: white;
+    width: fit-content;
+    border: none;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+} */
+
+
+
+
+
+
+
+.vertical-line {
+    background-color: gray;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    height: 20px;
+    width: 0.07px;
+}
+
+
+.horizontal-line {
+    color: gray;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    height: 1px;
+    width: 100%;
+}
